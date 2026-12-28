@@ -43,8 +43,8 @@ Path alias: `@/` -> `src/`.
 
 ```bash
 npm run dev              # Start Vite dev server
-npm run build            # TypeScript check + production build
-npm run build:debug      # Debug build
+npm run build            # Local extension with SQLite DevTools
+npm run build:release    # Distribution ZIP without SQLite DevTools
 npm run typecheck        # TypeScript type checking only
 npm run lint             # ESLint + typecheck
 npm run lint:fix         # ESLint auto-fix

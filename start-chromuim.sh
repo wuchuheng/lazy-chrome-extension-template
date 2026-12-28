@@ -24,6 +24,7 @@ function check_deps() {
 }
 
 function start_chromium() {
+    npm run build || return 1
     # 1. Ensure directory exists
     mkdir -p "$USER_DATA_DIR/Default"
 
@@ -55,7 +56,7 @@ function refresh_extension() {
         exit 1
     fi
 
-    npm run build:debug
+    npm run build || return 1
     # Execute the TypeScript reload script
     npx tsx scripts/reload.ts
 }

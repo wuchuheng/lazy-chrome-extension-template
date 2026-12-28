@@ -1,7 +1,9 @@
 import { defineManifest } from '@crxjs/vite-plugin'
+import { devtoolsPage } from './scripts/sqlite-dev-server.js'
 import pkg from './package.json'
 
-export default defineManifest({
+export default defineManifest(({ command }) => ({
+  ...(command === 'serve' && { devtools_page: devtoolsPage }),
   manifest_version: 3,
   name: pkg.name,
   version: pkg.version,
@@ -35,4 +37,4 @@ export default defineManifest({
   content_security_policy: {
     extension_pages: "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';",
   },
-})
+}))

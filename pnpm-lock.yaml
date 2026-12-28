@@ -24,8 +24,8 @@ importers:
         specifier: ^4.21.0
         version: 4.21.0
       web-sqlite-js:
-        specifier: ^2.3.0
-        version: 2.3.0
+        specifier: ^2.6.0
+        version: 2.6.0
     devDependencies:
       '@crxjs/vite-plugin':
         specifier: ^2.0.3
@@ -111,6 +111,9 @@ importers:
       vitest:
         specifier: ^4.0.18
         version: 4.0.18(@types/node@24.10.9)(@vitest/ui@4.0.18)(jiti@2.6.1)(lightningcss@1.30.2)(tsx@4.21.0)
+      web-sqlite-js-devtools:
+        specifier: 2.0.1
+        version: 2.0.1
 
 packages:
 
@@ -2302,8 +2305,11 @@ packages:
       jsdom:
         optional: true
 
-  web-sqlite-js@2.3.0:
-    resolution: {integrity: sha512-Yrz/XFefkwcAnjLWe64OxZU615wLcTJapXNiiGTJwKFERXADHGMixsLzvG7QD7+yDwUto+sEiGTfZ5eoe9YPrg==}
+  web-sqlite-js-devtools@2.0.1:
+    resolution: {integrity: sha512-BuZF9iwmJfwJtUeK28amZf85OlXD5D7lBZThjSqWWeYt27iItGAKT91ouDKRERSq0a06/j5S/lJFARqkd3rfjw==}
+
+  web-sqlite-js@2.6.0:
+    resolution: {integrity: sha512-UqPNVOgcEG34G6qJcS5mkNc79irYn/HPwrihUKZ8Uz9rMyZefAzXOof7pZN8y9RdyecdiuInF4vsc2idqZmxtA==}
 
   whatwg-encoding@3.1.1:
     resolution: {integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==}
@@ -4726,7 +4732,9 @@ snapshots:
       - tsx
       - yaml
 
-  web-sqlite-js@2.3.0: {}
+  web-sqlite-js-devtools@2.0.1: {}
+
+  web-sqlite-js@2.6.0: {}
 
   whatwg-encoding@3.1.1:
     dependencies:

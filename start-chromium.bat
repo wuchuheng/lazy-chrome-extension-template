@@ -22,6 +22,7 @@ echo   refresh - Reload the extension and refresh all pages
 exit /b 1
 
 :start_chromium
+call npm run build || exit /b 1
 :: 1. Ensure directory exists
 if not exist "%PREFS_DIR%" mkdir "%PREFS_DIR%"
 
@@ -54,7 +55,7 @@ if %errorlevel% neq 0 (
 )
 
 echo 🛠 Building...
-call npm run build:debug
+call npm run build || exit /b 1
 
 echo 🔄 Reloading extension...
 call npx tsx scripts/reload.ts
