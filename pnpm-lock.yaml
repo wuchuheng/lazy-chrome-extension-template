@@ -24,8 +24,8 @@ importers:
         specifier: ^4.21.0
         version: 4.21.0
       web-sqlite-js:
-        specifier: ^2.6.0
-        version: 2.6.0
+        specifier: 3.0.1
+        version: 3.0.1(react@19.2.3)
     devDependencies:
       '@crxjs/vite-plugin':
         specifier: ^2.0.3
@@ -112,8 +112,8 @@ importers:
         specifier: ^4.0.18
         version: 4.0.18(@types/node@24.10.9)(@vitest/ui@4.0.18)(jiti@2.6.1)(lightningcss@1.30.2)(tsx@4.21.0)
       web-sqlite-js-devtools:
-        specifier: 2.0.1
-        version: 2.0.1
+        specifier: 2.0.7
+        version: 2.0.7
 
 packages:
 
@@ -2305,11 +2305,28 @@ packages:
       jsdom:
         optional: true
 
-  web-sqlite-js-devtools@2.0.1:
-    resolution: {integrity: sha512-BuZF9iwmJfwJtUeK28amZf85OlXD5D7lBZThjSqWWeYt27iItGAKT91ouDKRERSq0a06/j5S/lJFARqkd3rfjw==}
+  web-sqlite-js-devtools@2.0.7:
+    resolution: {integrity: sha512-1WPJmzW5kfVGMvTCwmECCNZv7j6Q3BcZ8gmEPFn1Sm0vVmEd2LyHC3IDGEDYswo7N1dQQ8wbx2w3bj0rtt8lqw==}
 
-  web-sqlite-js@2.6.0:
-    resolution: {integrity: sha512-UqPNVOgcEG34G6qJcS5mkNc79irYn/HPwrihUKZ8Uz9rMyZefAzXOof7pZN8y9RdyecdiuInF4vsc2idqZmxtA==}
+  web-sqlite-js@3.0.1:
+    resolution: {integrity: sha512-g8j/sA/f8L/E523XgGqtRKVoCkgILhYg3TdHFYU1CQlWH8HedlSTyNhng3ZOg+Vm+i3ItHwvDq9mgTw5DguKIg==}
+    peerDependencies:
+      '@angular/core': ^21.0.0
+      react: ^18.3.1 || ^19.0.0
+      solid-js: ^1.9.0
+      svelte: ^5.0.0
+      vue: ^3.5.0
+    peerDependenciesMeta:
+      '@angular/core':
+        optional: true
+      react:
+        optional: true
+      solid-js:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
 
   whatwg-encoding@3.1.1:
     resolution: {integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==}
@@ -4732,9 +4749,11 @@ snapshots:
       - tsx
       - yaml
 
-  web-sqlite-js-devtools@2.0.1: {}
+  web-sqlite-js-devtools@2.0.7: {}
 
-  web-sqlite-js@2.6.0: {}
+  web-sqlite-js@3.0.1(react@19.2.3):
+    optionalDependencies:
+      react: 19.2.3
 
   whatwg-encoding@3.1.1:
     dependencies:
